@@ -19,12 +19,17 @@ export const Logo: React.FC<LogoProps> = ({
   const taglineColor = variant === 'dark' ? BRAND_COLOR : '#F9A8B8';
 
   return (
-    <div className={`flex items-center gap-2.5 ${className}`}>
+    <div
+      className={`notranslate flex items-center gap-2.5 ${className}`}
+      translate="no"
+      lang="sv"
+    >
       {/* Wordmark */}
       <div className="flex flex-col leading-none">
         <span
           className="font-black tracking-tight text-lg sm:text-xl md:text-2xl"
           style={{ color: textColor, fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}
+          translate="no"
         >
           HUSDJURSHÄLSAN
         </span>
@@ -32,6 +37,7 @@ export const Logo: React.FC<LogoProps> = ({
           <span
             className="text-[10px] sm:text-xs font-semibold tracking-wide mt-0.5 self-end"
             style={{ color: taglineColor, fontFamily: 'Inter, sans-serif' }}
+            translate="no"
           >
             Veterinärklinik
           </span>
